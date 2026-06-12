@@ -9,13 +9,13 @@
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #e8e8e8; display: flex; flex-direction: column; align-items: center; padding: 24px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans TC', sans-serif; }
   .flow-label { font-size: 12px; color: #6B7280; margin-bottom: 10px; letter-spacing: 0.04em; }
-  .ph { background: #F3F4F6; border-radius: 20px; overflow: hidden; border: 0.5px solid #D1D5DB; width: 360px; min-height: 680px; display: flex; flex-direction: column; position: relative; }
+  .ph { background: #F3F4F6; border-radius: 20px; overflow: hidden; border: 0.5px solid #E5E7EB; width: 360px; min-height: 680px; display: flex; flex-direction: column; position: relative; }
   .screen { display: none; flex-direction: column; flex: 1; overflow: hidden; }
   .screen.active { display: flex; }
 
   /* ── topbar ── */
   .topbar { background: #013E6E; padding: 14px 16px; display: flex; align-items: center; flex-shrink: 0; }
-  .topbar-back { font-size: 13px; color: rgba(255,255,255,0.75); background: none; border: none; cursor: pointer; display: flex; align-items: center; gap: 4px; padding: 0; white-space: nowrap; }
+  .topbar-back { font-size: 12px; color: rgba(255,255,255,0.75); background: none; border: none; cursor: pointer; display: flex; align-items: center; gap: 4px; padding: 0; white-space: nowrap; }
   .topbar-title { font-size: 15px; font-weight: 500; color: #fff; flex: 1; text-align: center; }
   .topbar-spacer { width: 52px; }
   .topbar-menu { font-size: 20px; color: rgba(255,255,255,0.7); background: none; border: none; cursor: pointer; padding: 0; width: 52px; }
@@ -33,28 +33,28 @@
   .drawer-footer { padding: 12px 16px 16px; border-top: 0.5px solid #F3F4F6; }
   .nav-card { display: flex; align-items: center; gap: 10px; width: 100%; padding: 11px 14px; border-radius: 12px; margin-bottom: 8px; cursor: pointer; text-align: left; border: none; }
   .nav-card.blue { background-color: #E6F1FB; border: 0.5px solid #B5D4F4; }
-  .nav-card.teal { background-color: #E1F5EE; border: 0.5px solid #9FE1CB; }
+  .nav-card.teal { background-color: #FBEAF0; border: 0.5px solid #ED93B1; }
   .nav-icon-bare { font-size: 20px; flex-shrink: 0; }
   .nav-icon-bare.blue { color: #1A6FA8; }
-  .nav-icon-bare.teal { color: #2EB6AA; }
+  .nav-icon-bare.teal { color: #DB536A; }
   .nav-title { font-size: 15px; font-weight: 500; margin: 0; flex: 1; }
   .nav-title.blue { color: #0C447C; }
-  .nav-title.teal { color: #085041; }
-  .nav-arrow { font-size: 16px; flex-shrink: 0; }
+  .nav-title.teal { color: #72243E; }
+  .nav-arrow { font-size: 17px; flex-shrink: 0; }
   .nav-arrow.blue { color: #1A6FA8; }
-  .nav-arrow.teal { color: #2EB6AA; }
+  .nav-arrow.teal { color: #DB536A; }
   .d-divider { height: 0.5px; background: #F3F4F6; margin: 16px 0 12px; }
-  .d-divider-label { font-size: 11px; font-weight: 500; color: #6B7280; letter-spacing: 0.05em; margin: 0 0 10px; }
+  .d-divider-label { font-size: 12px; font-weight: 500; color: #6B7280; letter-spacing: 0.05em; margin: 0 0 10px; }
   .chat-item { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 0.5px solid #F3F4F6; }
   .chat-item:last-child { border-bottom: none; }
   .chat-dot { width: 30px; height: 30px; border-radius: 50%; background: #E6F1FB; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .chat-dot i { font-size: 13px; color: #1A6FA8; }
+  .chat-dot i { font-size: 12px; color: #1A6FA8; }
   .chat-info { flex: 1; min-width: 0; }
-  .chat-name { font-size: 13px; font-weight: 500; color: #1A1A2E; margin: 0 0 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .chat-meta { font-size: 11px; color: #6B7280; margin: 0; }
+  .chat-name { font-size: 12px; font-weight: 500; color: #1A1A2E; margin: 0 0 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chat-meta { font-size: 12px; color: #6B7280; margin: 0; }
   .chat-actions { display: flex; gap: 8px; flex-shrink: 0; }
-  .chat-actions i { font-size: 14px; color: #D1D5DB; }
-  .logout-btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 11px; border-radius: 10px; border: 0.5px solid #E5E7EB; background-color: #fff; font-size: 13px; color: #6B7280; cursor: pointer; }
+  .chat-actions i { font-size: 14px; color: #E5E7EB; }
+  .logout-btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 11px; border-radius: 10px; border: 0.5px solid #E5E7EB; background-color: #fff; font-size: 12px; color: #6B7280; cursor: pointer; }
 
   /* ── 共用 body ── */
   .body { padding: 16px; overflow-y: auto; flex: 1; }
@@ -73,13 +73,13 @@
   .h-title.blue { color: #0C447C; } .h-title.teal { color: #085041; }
   .h-desc { font-size: 12px; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .h-desc.blue { color: #185FA5; } .h-desc.teal { color: #0F6E56; }
-  .h-arrow { font-size: 18px; flex-shrink: 0; }
+  .h-arrow { font-size: 17px; flex-shrink: 0; }
   .h-arrow.blue { color: #1A6FA8; } .h-arrow.teal { color: #2EB6AA; }
-  .helper { display: flex; align-items: center; gap: 10px; padding: 12px 14px; margin-top: 4px; border-radius: 10px; border: 0.5px dashed #D1D5DB; cursor: pointer; }
-  .helper i.helper-icon { font-size: 16px; color: #6B7280; flex-shrink: 0; }
+  .helper { display: flex; align-items: center; gap: 10px; padding: 12px 14px; margin-top: 4px; border-radius: 10px; border: 0.5px dashed #E5E7EB; cursor: pointer; }
+  .helper i.helper-icon { font-size: 17px; color: #6B7280; flex-shrink: 0; }
   .helper-content strong { font-size: 14px; font-weight: 500; color: #1A1A2E; display: block; margin-bottom: 2px; }
   .helper-content span { font-size: 12px; color: #6B7280; }
-  .helper i.helper-arr { font-size: 14px; color: #D1D5DB; margin-left: auto; flex-shrink: 0; }
+  .helper i.helper-arr { font-size: 14px; color: #E5E7EB; margin-left: auto; flex-shrink: 0; }
 
   /* ══ 選擇頁 ══ */
   .tab-row { display: grid; grid-template-columns: 1fr 1fr; background: #E5E7EB; border-radius: 10px; padding: 3px; margin-bottom: 16px; }
@@ -88,50 +88,50 @@
   .type-card { background: #fff; border-radius: 14px; border: 0.5px solid #E5E7EB; margin-bottom: 10px; overflow: hidden; }
   .type-card.expanded { border-color: #B5D4F4; }
   .type-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; cursor: pointer; gap: 8px; }
-  .type-name { font-size: 16px; font-weight: 500; color: #1A1A2E; margin-bottom: 8px; }
+  .type-name { font-size: 17px; font-weight: 500; color: #1A1A2E; margin-bottom: 8px; }
   .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
   .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; background: #E6F1FB; color: #0C447C; }
-  .chevron { font-size: 16px; color: #B5D4F4; flex-shrink: 0; transition: transform 0.2s; display: inline-block; }
+  .chevron { font-size: 17px; color: #B5D4F4; flex-shrink: 0; transition: transform 0.2s; display: inline-block; }
   .chevron.open { transform: rotate(180deg); }
   .student-list { border-top: 0.5px solid #E6F1FB; padding: 8px 12px 12px; display: none; }
   .student-list.visible { display: block; }
   .student-item { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 10px; background: #F3F4F6; margin-top: 8px; cursor: pointer; }
-  .student-avatar { width: 32px; height: 32px; border-radius: 50%; background: #1A6FA8; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 13px; font-weight: 500; color: #fff; }
+  .student-avatar { width: 32px; height: 32px; border-radius: 50%; background: #1A6FA8; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 12px; font-weight: 500; color: #fff; }
   .student-info { flex: 1; min-width: 0; }
   .student-name { font-size: 14px; font-weight: 500; color: #1A1A2E; margin-bottom: 2px; }
-  .student-desc { font-size: 12px; color: #6B7280; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .student-arrow { font-size: 16px; color: #1A6FA8; flex-shrink: 0; }
+  .student-desc { font-size: 12px; color: #6B7280; line-height: 1.5; white-space: normal; }
+  .student-arrow { font-size: 17px; color: #1A6FA8; flex-shrink: 0; }
   .scene-card { background: #fff; border-radius: 14px; border: 0.5px solid #E5E7EB; margin-bottom: 10px; overflow: hidden; }
   .scene-card.expanded { border-color: #B5D4F4; }
   .scene-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; cursor: pointer; gap: 8px; }
-  .scene-title { font-size: 16px; font-weight: 500; color: #1A1A2E; margin-bottom: 4px; }
-  .scene-desc { font-size: 13px; color: #6B7280; line-height: 1.5; }
+  .scene-title { font-size: 17px; font-weight: 500; color: #1A1A2E; margin-bottom: 4px; }
+  .scene-desc { font-size: 12px; color: #6B7280; line-height: 1.5; }
 
   /* ══ 對話背景資訊 ══ */
   .info-section { background: #fff; border-radius: 14px; border: 0.5px solid #E5E7EB; padding: 16px; margin-bottom: 12px; }
-  .info-label { font-size: 11px; font-weight: 500; color: #1A6FA8; letter-spacing: 0.05em; margin-bottom: 6px; }
+  .info-label { font-size: 12px; font-weight: 500; color: #1A6FA8; letter-spacing: 0.05em; margin-bottom: 6px; }
   .info-title { font-size: 17px; font-weight: 500; color: #1A1A2E; margin-bottom: 4px; }
-  .info-note { font-size: 13px; color: #6B7280; line-height: 1.6; }
+  .info-note { font-size: 12px; color: #6B7280; line-height: 1.6; }
   .info-goal { font-size: 14px; color: #1A1A2E; line-height: 1.7; }
   .comic-block { background: #fff; border-radius: 14px; border: 0.5px solid #E5E7EB; margin-bottom: 12px; overflow: hidden; }
   .comic-block-header { padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 0.5px solid #F3F4F6; }
-  .comic-block-title { font-size: 13px; font-weight: 500; color: #1A1A2E; }
+  .comic-block-title { font-size: 12px; font-weight: 500; color: #1A1A2E; }
   .dots-row { display: flex; gap: 5px; }
-  .dot { width: 6px; height: 6px; border-radius: 50%; background: #D1D5DB; transition: background 0.2s; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: #E5E7EB; transition: background 0.2s; }
   .dot.active { background: #1A6FA8; }
   .comic-img-area { position: relative; margin: 12px 12px 0; border-radius: 10px; overflow: hidden; background: #F3F4F6; aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; user-select: none; }
   .comic-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 100%; height: 100%; }
-  .comic-placeholder .pl-label { font-size: 13px; color: #9CA3AF; }
-  .comic-placeholder .pl-sub { font-size: 11px; color: #B5D4F4; }
-  .comic-arr { position: absolute; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.9); border: 0.5px solid #E5E7EB; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 16px; color: #1A6FA8; z-index: 2; }
+  .comic-placeholder .pl-label { font-size: 12px; color: #9CA3AF; }
+  .comic-placeholder .pl-sub { font-size: 12px; color: #B5D4F4; }
+  .comic-arr { position: absolute; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,0.9); border: 0.5px solid #E5E7EB; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 17px; color: #1A6FA8; z-index: 2; }
   .comic-arr.left { left: 8px; } .comic-arr.right { right: 8px; }
   .comic-arr.hidden { opacity: 0; pointer-events: none; }
   .comic-caption { padding: 12px 16px 14px; }
   .comic-caption-text { font-size: 14px; color: #1A1A2E; line-height: 1.6; text-align: center; }
   .bottom-bar { padding: 12px 16px 20px; background: #F3F4F6; flex-shrink: 0; }
   .comic-hint { font-size: 12px; color: #9CA3AF; text-align: center; padding: 0 0 8px; }
-  .start-btn { width: 100%; padding: 14px; border-radius: 14px; background: #1A6FA8; border: none; font-size: 16px; font-weight: 500; color: #fff; cursor: pointer; }
-  .start-btn:disabled { background: #B5D4F4; cursor: default; }
+  .start-btn { width: 100%; padding: 14px; border-radius: 14px; background: #1A6FA8; border: none; font-size: 17px; font-weight: 500; color: #fff; cursor: pointer; }
+  .start-btn:disabled { background: #F3F4F6; color: #9CA3AF; cursor: default; }
 
   /* ══ 對話頁 ══ */
   .chat-messages { flex: 1; overflow-y: auto; padding: 16px 12px; display: flex; flex-direction: column; gap: 12px; background: #F3F4F6; }
@@ -143,17 +143,17 @@
   .coach-av i { font-size: 14px; color: #2EB6AA; }
   .bwrap { display: flex; flex-direction: column; max-width: 78%; }
   .bwrap.me { align-items: flex-end; } .bwrap.them { align-items: flex-start; }
-  .sname { font-size: 11px; font-weight: 500; color: #1A6FA8; margin-bottom: 3px; }
-  .cname { font-size: 11px; font-weight: 500; color: #2EB6AA; margin-bottom: 3px; }
+  .sname { font-size: 12px; font-weight: 500; color: #1A6FA8; margin-bottom: 3px; }
+  .cname { font-size: 12px; font-weight: 500; color: #2EB6AA; margin-bottom: 3px; }
   .bubble { padding: 10px 13px; border-radius: 16px; font-size: 14px; line-height: 1.6; }
   .bubble.me { background: #1A6FA8; color: #fff; border-bottom-right-radius: 4px; }
   .bubble.them { background: #fff; color: #1A1A2E; border: 0.5px solid #E5E7EB; border-bottom-left-radius: 4px; }
   .bubble.coach { background: #E1F5EE; color: #085041; border: 0.5px solid #9FE1CB; border-bottom-left-radius: 4px; }
-  .btime { font-size: 11px; color: #9CA3AF; margin-top: 3px; }
+  .btime { font-size: 12px; color: #9CA3AF; margin-top: 3px; }
 
   /* input bar */
   .input-bar { background: #fff; border-top: 0.5px solid #E5E7EB; padding: 10px 12px; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-  .left-btn { display: flex; align-items: center; gap: 5px; padding: 0 12px; height: 36px; border-radius: 20px; font-size: 13px; font-weight: 500; border: none; cursor: pointer; white-space: nowrap; flex-shrink: 0; }
+  .left-btn { display: flex; align-items: center; gap: 5px; padding: 0 12px; height: 36px; border-radius: 20px; font-size: 12px; font-weight: 500; border: none; cursor: pointer; white-space: nowrap; flex-shrink: 0; }
   .left-btn i { font-size: 14px; }
   .left-btn.coach-disabled { background: #F3F4F6; color: #9CA3AF; cursor: default; }
   .left-btn.coach-enabled { background: #E1F5EE; color: #085041; border: 0.5px solid #9FE1CB; }
@@ -163,7 +163,7 @@
   .input-textarea { width: 100%; padding: 8px 12px; border-radius: 20px; border: 0.5px solid #E5E7EB; background: #F3F4F6; font-size: 14px; color: #1A1A2E; resize: none; font-family: inherit; line-height: 1.5; overflow: hidden; outline: none; display: block; }
   .input-textarea::placeholder { color: #9CA3AF; }
   .send-btn { width: 36px; height: 36px; border-radius: 50%; background: #1A6FA8; border: none; display: flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0; }
-  .send-btn i { font-size: 16px; color: #fff; }
+  .send-btn i { font-size: 17px; color: #fff; }
 
   /* ── 諮詢教練 popup（置中，箭頭左下指向按鈕） ── */
   .popup-overlay { display: none; position: absolute; inset: 0; background: rgba(1,62,110,0.35); border-radius: 20px; z-index: 20; align-items: center; justify-content: center; padding: 24px; }
@@ -188,9 +188,9 @@
   .emotion-overlay.open { display: flex; }
   .emotion-body { flex: 1; overflow-y: auto; padding: 16px; }
   .emotion-header { font-size: 15px; font-weight: 500; color: #1A1A2E; margin-bottom: 4px; }
-  .emotion-sub { font-size: 13px; color: #6B7280; margin-bottom: 16px; line-height: 1.6; }
+  .emotion-sub { font-size: 12px; color: #6B7280; margin-bottom: 16px; line-height: 1.6; }
   .phase-tabs { display: flex; gap: 6px; margin-bottom: 16px; }
-  .phase-tab { flex: 1; padding: 8px 4px; border-radius: 10px; border: 0.5px solid #E5E7EB; background: #fff; font-size: 11px; text-align: center; cursor: pointer; color: #6B7280; line-height: 1.4; }
+  .phase-tab { flex: 1; padding: 8px 4px; border-radius: 10px; border: 0.5px solid #E5E7EB; background: #fff; font-size: 12px; text-align: center; cursor: pointer; color: #6B7280; line-height: 1.4; }
   .phase-tab.current { border-width: 1.5px; font-weight: 500; }
   .phase-tab.current.rose { background: #FBEAF0; border-color: #DB536A; color: #72243E; }
   .phase-tab.current.orange { background: #FEF0E4; border-color: #EA8C2E; color: #7A3A0A; }
@@ -198,11 +198,11 @@
   .phase-tab.current.olive { background: #F0F4DC; border-color: #B7B833; color: #4A4C10; }
   .phase-tab.current.none { border-color: #B5D4F4; color: #0C447C; background: #E6F1FB; }
   .phase-tab.done { background: #F3F4F6; border-color: #E5E7EB; }
-  .tab-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #D1D5DB; margin-bottom: 3px; }
+  .tab-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #E5E7EB; margin-bottom: 3px; }
   .tab-dot.rose { background: #DB536A; } .tab-dot.orange { background: #EA8C2E; } .tab-dot.teal-q { background: #2EB6AA; } .tab-dot.olive { background: #B7B833; }
   .tab-label { display: block; font-size: 10px; color: #6B7280; }
-  .tab-word { display: block; font-size: 11px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .axis-label { text-align: center; font-size: 11px; color: #6B7280; margin: 4px 0; }
+  .tab-word { display: block; font-size: 12px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .axis-label { text-align: center; font-size: 12px; color: #6B7280; margin: 4px 0; }
   .axis-row { display: flex; align-items: stretch; gap: 4px; }
   .axis-side { font-size: 10px; color: #6B7280; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; display: flex; align-items: center; flex-shrink: 0; }
   .axis-side-r { font-size: 10px; color: #6B7280; writing-mode: vertical-rl; white-space: nowrap; display: flex; align-items: center; flex-shrink: 0; }
@@ -215,7 +215,7 @@
   .quad-cell.active.rose { border-color: #DB536A; } .quad-cell.active.orange { border-color: #EA8C2E; }
   .quad-cell.active.teal-q { border-color: #2EB6AA; } .quad-cell.active.olive { border-color: #B7B833; }
   .quad-cell.inactive { opacity: 0.35; }
-  .qct { font-size: 11px; font-weight: 500; margin-bottom: 2px; }
+  .qct { font-size: 12px; font-weight: 500; margin-bottom: 2px; }
   .qct.rose { color: #72243E; } .qct.orange { color: #7A3A0A; } .qct.teal-q { color: #085041; } .qct.olive { color: #4A4C10; }
   .qch { font-size: 10px; color: #6B7280; }
   .axis-cross-h { position: absolute; top: 50%; left: 0; right: 0; height: 0.5px; background: #E5E7EB; pointer-events: none; }
@@ -232,7 +232,7 @@
   .cell.sel.olive { background: #B7B833; color: #fff; border-color: #7A7C1A; font-weight: 500; }
   .emotion-footer { padding: 12px 16px 20px; background: #F3F4F6; flex-shrink: 0; border-top: 0.5px solid #E5E7EB; }
   .confirm-btn { width: 100%; padding: 13px; border-radius: 14px; background: #1A6FA8; border: none; font-size: 15px; font-weight: 500; color: #fff; cursor: pointer; }
-  .confirm-btn:disabled { background: #B5D4F4; cursor: default; }
+  .confirm-btn:disabled { background: #F3F4F6; color: #9CA3AF; cursor: default; }
 
   /* ── 反思 ── */
   .reflect-overlay { display: none; position: absolute; inset: 0; background: #fff; border-radius: 20px; z-index: 30; flex-direction: column; overflow: hidden; }
@@ -243,35 +243,36 @@
   .prog-seg.done { background: #DB536A; } .prog-seg.active { background: #DB536A; opacity: 0.5; }
   .prog-label { font-size: 12px; color: #6B7280; margin-bottom: 24px; }
   .reflect-category { font-size: 12px; font-weight: 500; color: #DB536A; margin-bottom: 8px; letter-spacing: 0.04em; }
-  .reflect-question { font-size: 18px; font-weight: 500; color: #1A1A2E; margin-bottom: 20px; line-height: 1.5; }
+  .reflect-question { font-size: 17px; font-weight: 500; color: #1A1A2E; margin-bottom: 20px; line-height: 1.5; }
   .reflect-textarea { width: 100%; padding: 14px; border-radius: 12px; border: 0.5px solid #E5E7EB; background: #F3F4F6; font-size: 14px; color: #1A1A2E; resize: none; font-family: inherit; line-height: 1.6; outline: none; min-height: 120px; }
   .reflect-textarea::placeholder { color: #9CA3AF; }
-  .reflect-hints-title { font-size: 13px; font-weight: 500; color: #DB536A; margin: 16px 0 8px; }
-  .reflect-hint { font-size: 13px; color: #6B7280; margin-bottom: 6px; line-height: 1.5; }
+  .reflect-hints-title { font-size: 12px; font-weight: 500; color: #DB536A; margin: 16px 0 8px; }
+  .reflect-hint { font-size: 12px; color: #6B7280; margin-bottom: 6px; line-height: 1.5; }
   .reflect-footer { padding: 10px 16px 20px; background: #fff; border-top: 0.5px solid #F3F4F6; display: flex; gap: 8px; flex-shrink: 0; }
-  .reflect-nav-btn { flex: 1; padding: 12px; border-radius: 12px; border: 0.5px solid #E5E7EB; background: #F3F4F6; font-size: 14px; color: #6B7280; cursor: pointer; }
-  .reflect-skip-btn { flex: 1; padding: 12px; border-radius: 12px; border: 0.5px solid #E5E7EB; background: #fff; font-size: 14px; color: #6B7280; cursor: pointer; }
-  .reflect-next-btn { flex: 2; padding: 12px; border-radius: 12px; border: none; background: #DB536A; font-size: 14px; font-weight: 500; color: #fff; cursor: pointer; }
+  .reflect-nav-btn { flex: 1; padding: 9px 12px; border-radius: 12px; border: 0.5px solid #E5E7EB; background: #F3F4F6; font-size: 14px; color: #6B7280; cursor: pointer; }
+  .reflect-action-btn { flex: 2; padding: 9px 12px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.15s; }
+  .reflect-action-btn.skip { background: #fff; border: 1.5px solid #DB536A; color: #DB536A; }
+  .reflect-action-btn.next { background: #DB536A; border: none; color: #fff; }
 
   /* ── 反思完成 ── */
   .done-overlay { display: none; position: absolute; inset: 0; background: #fff; border-radius: 20px; z-index: 30; flex-direction: column; overflow: hidden; }
   .done-overlay.open { display: flex; }
   .done-body { flex: 1; overflow-y: auto; padding: 32px 16px 20px; }
-  .done-title { font-size: 24px; font-weight: 500; color: #1A1A2E; text-align: center; margin-bottom: 8px; }
+  .done-title { font-size: 22px; font-weight: 500; color: #1A1A2E; text-align: center; margin-bottom: 8px; }
   .done-sub { font-size: 14px; color: #6B7280; text-align: center; margin-bottom: 28px; line-height: 1.6; }
   .action-card { background: #fff; border-radius: 14px; border: 0.5px solid #E5E7EB; padding: 16px; margin-bottom: 16px; }
   .action-card-title { font-size: 15px; font-weight: 500; color: #1A1A2E; margin-bottom: 4px; }
   .action-card-sub { font-size: 12px; color: #6B7280; margin-bottom: 10px; }
-  .action-card-tag { font-size: 12px; color: #2EB6AA; margin-bottom: 8px; }
+  .action-card-tag { font-size: 12px; color: #DB536A; margin-bottom: 8px; }
   .action-input { font-size: 14px; color: #9CA3AF; padding: 10px 12px; background: #F3F4F6; border-radius: 8px; border: none; width: 100%; }
   .done-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .done-btn { padding: 13px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; text-align: center; }
+  .done-btn { padding: 11px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; text-align: center; }
   .done-btn.outline { background: #fff; border: 0.5px solid #E5E7EB; color: #1A1A2E; }
-  .done-btn.primary { background: #1A6FA8; border: none; color: #fff; grid-column: span 2; }
+  .done-btn.primary { background: #DB536A; border: none; color: #fff; grid-column: span 2; }
 </style>
 </head>
 <body>
-<p class="flow-label">完整流程 v4 — 點擊操作</p>
+<p class="flow-label">完整流程 v6 — 點擊操作</p>
 <div class="ph">
 
   <!-- 選單 -->
@@ -382,8 +383,7 @@
     </div>
     <div class="reflect-footer">
       <button class="reflect-nav-btn" id="reflect-prev" onclick="reflectPrev()" style="display:none">← 前一題</button>
-      <button class="reflect-skip-btn" onclick="reflectSkip()">跳過</button>
-      <button class="reflect-next-btn" id="reflect-next" onclick="reflectNext()">下一題 →</button>
+      <button class="reflect-action-btn skip" id="reflect-action" onclick="reflectAction()">先跳過</button>
     </div>
   </div>
 
@@ -400,9 +400,8 @@
         <input class="action-input" placeholder="安靜的陪伴就很有力量了" readonly>
       </div>
       <div class="done-btns">
-        <button class="done-btn outline" onclick="go('s-home')">再練一次</button>
-        <button class="done-btn outline" onclick="go('s-select')">換一位學生</button>
-        <button class="done-btn outline" onclick="closeDone()">結束今天</button>
+        <button class="done-btn outline" onclick="document.getElementById('done-overlay').classList.remove('open'); go('s-preload');">再練一次</button>
+        <button class="done-btn outline" onclick="document.getElementById('done-overlay').classList.remove('open'); go('s-select');">換一位學生</button>
         <button class="done-btn primary">看我的行動卡</button>
       </div>
     </div>
@@ -425,7 +424,7 @@
       </div>
       <div class="h-card teal">
         <div class="h-icon teal"><i class="ti ti-user-circle"></i></div>
-        <div class="h-content"><p class="h-title teal">教練回顧</p><p class="h-desc teal">基於過去 25 天對話，獲取建議</p></div>
+        <div class="h-content"><p class="h-title teal">學生案例討論</p><p class="h-desc teal">選擇一個課堂情境，進行案例分析練習</p></div>
         <i class="ti ti-chevron-right h-arrow teal"></i>
       </div>
       <div class="helper">
@@ -497,7 +496,7 @@
   <div class="screen" id="s-chat">
     <div class="topbar">
       <button class="topbar-menu" onclick="openDrawer()"><i class="ti ti-menu-2"></i></button>
-      <div style="width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><i class="ti ti-user" style="font-size:18px;color:#fff;"></i></div>
+      <div style="width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;"><i class="ti ti-user" style="font-size:17px;color:#fff;"></i></div>
       <p class="topbar-title" style="text-align:left;padding-left:8px;">阿杰</p>
     </div>
     <div class="chat-messages" id="chat-body">
@@ -651,7 +650,12 @@ function openEmotion() {
   document.getElementById('confirm-btn').disabled = true;
   document.getElementById('emotion-overlay').classList.add('open');
 }
-function closeEmotion() { document.getElementById('emotion-overlay').classList.remove('open'); }
+function closeEmotion() {
+  document.getElementById('emotion-overlay').classList.remove('open');
+  if (coachUnlocked) {
+    document.getElementById('left-btn').className = 'left-btn coach-enabled';
+  }
+}
 function finishEmotion() {
   if (phases.some(p=>!eState[p].word)) return;
   closeEmotion(); reflectMode = true;
@@ -732,18 +736,35 @@ function renderReflect() {
   const d = reflectData[reflectStep];
   document.getElementById('reflect-cat').textContent = d.cat;
   document.getElementById('reflect-q').textContent = d.q;
-  document.getElementById('reflect-input').value = '';
+  const inp = document.getElementById('reflect-input');
+  inp.value = '';
+  inp.oninput = updateReflectBtn;
   d.hints.forEach((h,i) => { document.getElementById('hint-'+(i+1)).textContent = h; });
   document.getElementById('prog-label').textContent = `第 ${reflectStep+1} 題，共 3 題`;
   document.getElementById('reflect-prev').style.display = reflectStep>0?'block':'none';
-  document.getElementById('reflect-next').textContent = reflectStep<2?'下一題 →':'完成反思';
   document.getElementById('prog-bar').innerHTML = [0,1,2].map(i=>`<div class="prog-seg ${i<reflectStep?'done':i===reflectStep?'active':''}"></div>`).join('');
   document.getElementById('reflect-body').scrollTop = 0;
+  updateReflectBtn();
 }
-function reflectNext() { if (reflectStep<2) { reflectStep++; renderReflect(); } else { closeReflect(); document.getElementById('done-overlay').classList.add('open'); } }
+function updateReflectBtn() {
+  const hasText = document.getElementById('reflect-input').value.trim().length > 0;
+  const btn = document.getElementById('reflect-action');
+  const isLast = reflectStep === 2;
+  if (hasText) {
+    btn.className = 'reflect-action-btn next';
+    btn.textContent = isLast ? '完成反思' : '下一題 →';
+  } else {
+    btn.className = 'reflect-action-btn skip';
+    btn.textContent = '先跳過';
+  }
+}
+function reflectAction() {
+  if (reflectStep<2) { reflectStep++; renderReflect(); }
+  else { closeReflect(); document.getElementById('done-overlay').classList.add('open'); }
+}
+function reflectNext() { reflectAction(); }
 function reflectPrev() { if (reflectStep>0) { reflectStep--; renderReflect(); } }
-function reflectSkip() { reflectNext(); }
-function closeDone() { document.getElementById('done-overlay').classList.remove('open'); }
+function reflectSkip() { reflectAction(); }
 </script>
 </body>
 </html>
